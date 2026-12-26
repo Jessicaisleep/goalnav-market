@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "title": { "en": "GoalNav Plugins", "zh": "GoalNav 插件" },
+  "description": {
+    "en": "GoalNav bundles for DeepSeek Harness: goal-anchored DAG plans, evidence-bound progress, approval and stage acceptance, route handoff, and an editable sidebar topology with mascot fish.",
+    "zh": "GoalNav 为 DeepSeek Harness 提供的插件：目标锚定的计划 DAG、证据绑定的进度、审批与阶段验收、路线交接，以及可编辑的侧栏拓扑与大肥鱼桌宠。"
+  },
+  "metadata": {
+    "categories": { "agent": { "title": { "en": "Agent", "zh": "Agent 工作流" } } },
+    "labels": { "goal-tracking": { "title": { "en": "Goal tracking", "zh": "目标追踪" } } }
+  },
+  "plugins": [
+    {
+      "name": "dsh-goalnav",
+      "title": { "en": "GoalNav", "zh": "GoalNav 导航仪" },
+      "description": {
+        "en": "Anchor long-horizon agent work to a goal: DAG plans with switchable routes, evidence-bound claims, approval and per-stage acceptance with backward traceback, and an editable right-sidebar topology with clickable mascot fish. Registers 10 agent tools plus a settings progress panel.",
+        "zh": "给长周期 Agent 任务一个锚点：可切换路线的计划 DAG、证据绑定的进度声明、计划审批与阶段验收（失败沿拓扑倒查），以及可编辑的右侧栏拓扑与可点击的大肥鱼桌宠。注册 10 个 Agent 工具和设置页进度面板。"
+      },
+      "icon": "icons/dsh-goalnav.svg",
+      "author": "Jessicaisleep",
+      "homepage": "https://github.com/Jessicaisleep/goalnav#readme",
+      "repository": {
+        "url": "https://github.com/Jessicaisleep/goalnav",
+        "directory": "src/adapters/dsh"
+      },
+      "metadata": {
+        "category": "agent",
+        "labels": ["goal-tracking"]
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1798297436,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.1-rc.1 <0.4.0-0" }
+        }
+      ]
+    }
+  ]
+}
